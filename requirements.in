@@ -1,0 +1,16 @@
+# Direct dependencies of the project (edited by hand).
+# The fully pinned, reproducible lock file is requirements.txt (generated from this file).
+numpy
+pandas
+scipy
+statsmodels
+scikit-learn
+matplotlib
+seaborn
+plotly
+holidays
+pyreadr
+openpyxl
+python-pptx
+tabulate
+pytest
