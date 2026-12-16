@@ -1,0 +1,5 @@
+{
+  "ets_holt_winters": "ets_damped_trend",
+  "ridge_direct": "ridge_alpha_1000",
+  "hgb_direct": "hgb_leaves15_iter100_abs"
+}

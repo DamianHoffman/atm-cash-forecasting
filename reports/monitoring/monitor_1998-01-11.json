@@ -1,0 +1,34 @@
+{
+  "as_of": "1998-01-11",
+  "status": "ALERT",
+  "forecast_flags": [
+    "ERROR_DRIFT"
+  ],
+  "data_flags": [
+    "EXTREME_VALUES"
+  ],
+  "accuracy": [
+    {
+      "model": "hgb_direct",
+      "wape": 28.802356382961626,
+      "mase": 1.3194820016898439,
+      "bias": -1.5883867740601647,
+      "n": 3074
+    },
+    {
+      "model": "mean_same_weekday_4w",
+      "wape": 46.19346706008987,
+      "mase": 2.103744682839076,
+      "bias": 10.25281572799572,
+      "n": 3074
+    },
+    {
+      "model": "seasonal_naive_7",
+      "wape": 56.72607322741111,
+      "mase": 2.570122322899159,
+      "bias": 3.6946458571478757,
+      "n": 3074
+    }
+  ],
+  "reference_wape": 16.38970025753932
+}

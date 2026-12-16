@@ -1,0 +1,25 @@
+days,split,model,WAPE_%
+all days,dev,ets_holt_winters,22.44369715165727
+all days,dev,hgb_direct,18.877917784869712
+all days,dev,mean_same_weekday_4w,24.339733198618532
+all days,dev,naive,40.178034469521855
+all days,dev,ridge_direct,21.922672376027254
+all days,dev,seasonal_naive_7,28.025901551206854
+all days,holdout,ets_holt_winters,18.96165751394354
+all days,holdout,hgb_direct,18.18006569544554
+all days,holdout,mean_same_weekday_4w,19.891203803815678
+all days,holdout,naive,41.016113800205574
+all days,holdout,ridge_direct,19.325845940090183
+all days,holdout,seasonal_naive_7,23.065524197518855
+without unexplained network-wide low days,dev,ets_holt_winters,22.000716979920753
+without unexplained network-wide low days,dev,hgb_direct,18.41242486563277
+without unexplained network-wide low days,dev,mean_same_weekday_4w,23.882755759473554
+without unexplained network-wide low days,dev,naive,39.998181062516444
+without unexplained network-wide low days,dev,ridge_direct,21.47699992763241
+without unexplained network-wide low days,dev,seasonal_naive_7,27.59508759739091
+without unexplained network-wide low days,holdout,ets_holt_winters,17.67287250873735
+without unexplained network-wide low days,holdout,hgb_direct,16.681354399012687
+without unexplained network-wide low days,holdout,mean_same_weekday_4w,18.41152297898184
+without unexplained network-wide low days,holdout,naive,40.74471554068531
+without unexplained network-wide low days,holdout,ridge_direct,17.981981958549223
+without unexplained network-wide low days,holdout,seasonal_naive_7,21.688293285392113

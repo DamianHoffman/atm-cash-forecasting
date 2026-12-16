@@ -1,0 +1,163 @@
+setting,iterations,train_WAPE_%,validation_WAPE_%
+"simple trees (15 leaves, min 40 rows/leaf)",1,30.027190192087943,34.29169648236804
+"simple trees (15 leaves, min 40 rows/leaf)",5,24.542630099016865,29.06247493822235
+"simple trees (15 leaves, min 40 rows/leaf)",10,20.7418079227756,25.29426935809176
+"simple trees (15 leaves, min 40 rows/leaf)",15,18.710040549264733,23.000754435525963
+"simple trees (15 leaves, min 40 rows/leaf)",20,17.583627139149993,21.61092267693939
+"simple trees (15 leaves, min 40 rows/leaf)",25,16.845867909630847,20.672777455660437
+"simple trees (15 leaves, min 40 rows/leaf)",30,16.426955111049573,20.20485788554653
+"simple trees (15 leaves, min 40 rows/leaf)",35,16.120724555204472,19.821456618404184
+"simple trees (15 leaves, min 40 rows/leaf)",40,15.901657169063249,19.5255856240678
+"simple trees (15 leaves, min 40 rows/leaf)",45,15.745724575964243,19.352277853968758
+"simple trees (15 leaves, min 40 rows/leaf)",50,15.610449992771798,19.275108192224124
+"simple trees (15 leaves, min 40 rows/leaf)",55,15.505680978825406,19.200122749818046
+"simple trees (15 leaves, min 40 rows/leaf)",60,15.414526259162399,19.113713251865267
+"simple trees (15 leaves, min 40 rows/leaf)",65,15.326029523681353,19.02543176956629
+"simple trees (15 leaves, min 40 rows/leaf)",70,15.23194809484498,19.04120019634967
+"simple trees (15 leaves, min 40 rows/leaf)",75,15.150045268216807,18.991928789631274
+"simple trees (15 leaves, min 40 rows/leaf)",80,15.08285849120824,18.954844066128583
+"simple trees (15 leaves, min 40 rows/leaf)",85,15.017905099999217,18.919846973396165
+"simple trees (15 leaves, min 40 rows/leaf)",90,14.962513125667249,18.883838669593427
+"simple trees (15 leaves, min 40 rows/leaf)",95,14.901874356901477,18.86003509194075
+"simple trees (15 leaves, min 40 rows/leaf)",100,14.857194811360031,18.85562531298705
+"simple trees (15 leaves, min 40 rows/leaf)",105,14.80585544599061,18.836441785936803
+"simple trees (15 leaves, min 40 rows/leaf)",110,14.751319355248201,18.84219212320053
+"simple trees (15 leaves, min 40 rows/leaf)",115,14.703309310358593,18.82714171933281
+"simple trees (15 leaves, min 40 rows/leaf)",120,14.663704587855209,18.829416180698125
+"simple trees (15 leaves, min 40 rows/leaf)",125,14.626323204078053,18.8196346808384
+"simple trees (15 leaves, min 40 rows/leaf)",130,14.598770521965058,18.802162317299484
+"simple trees (15 leaves, min 40 rows/leaf)",135,14.563610468600842,18.778162394388218
+"simple trees (15 leaves, min 40 rows/leaf)",140,14.52623990426427,18.79806873957284
+"simple trees (15 leaves, min 40 rows/leaf)",145,14.491569232309889,18.804095228212557
+"simple trees (15 leaves, min 40 rows/leaf)",150,14.461697814391277,18.806996086161398
+"simple trees (15 leaves, min 40 rows/leaf)",155,14.431419015465172,18.819230935719578
+"simple trees (15 leaves, min 40 rows/leaf)",160,14.405043710788023,18.818477204722626
+"simple trees (15 leaves, min 40 rows/leaf)",165,14.379010074984468,18.811556509585383
+"simple trees (15 leaves, min 40 rows/leaf)",170,14.349448873820444,18.80670536539944
+"simple trees (15 leaves, min 40 rows/leaf)",175,14.32288782228894,18.798437733956177
+"simple trees (15 leaves, min 40 rows/leaf)",180,14.294648415156303,18.8344886131131
+"simple trees (15 leaves, min 40 rows/leaf)",185,14.269994565413857,18.827928109179922
+"simple trees (15 leaves, min 40 rows/leaf)",190,14.249171159243701,18.816053519317855
+"simple trees (15 leaves, min 40 rows/leaf)",195,14.228206392355595,18.811512224994452
+"simple trees (15 leaves, min 40 rows/leaf)",200,14.207227446905419,18.80694530728896
+"simple trees (15 leaves, min 40 rows/leaf)",205,14.185405813547234,18.802230600743897
+"simple trees (15 leaves, min 40 rows/leaf)",210,14.165288029000408,18.805757511182367
+"simple trees (15 leaves, min 40 rows/leaf)",215,14.146666001500542,18.821163284298827
+"simple trees (15 leaves, min 40 rows/leaf)",220,14.115390097305044,18.820865932850964
+"simple trees (15 leaves, min 40 rows/leaf)",225,14.091406211449275,18.819396484799046
+"simple trees (15 leaves, min 40 rows/leaf)",230,14.065911185100717,18.808665341524577
+"simple trees (15 leaves, min 40 rows/leaf)",235,14.044518716430172,18.804784626859966
+"simple trees (15 leaves, min 40 rows/leaf)",240,14.028464592979669,18.805726025388434
+"simple trees (15 leaves, min 40 rows/leaf)",245,14.007011927169234,18.807724946045933
+"simple trees (15 leaves, min 40 rows/leaf)",250,13.98648122868158,18.80961707651374
+"simple trees (15 leaves, min 40 rows/leaf)",255,13.968976527248227,18.80531622250347
+"simple trees (15 leaves, min 40 rows/leaf)",260,13.94784619713199,18.81646104405947
+"simple trees (15 leaves, min 40 rows/leaf)",265,13.929463990688697,18.81347201989829
+"simple trees (15 leaves, min 40 rows/leaf)",270,13.90870445831158,18.81196544333488
+"simple trees (15 leaves, min 40 rows/leaf)",275,13.893591210159487,18.816275415527027
+"simple trees (15 leaves, min 40 rows/leaf)",280,13.872476741487205,18.82548640639094
+"simple trees (15 leaves, min 40 rows/leaf)",285,13.850599584766313,18.818668842965522
+"simple trees (15 leaves, min 40 rows/leaf)",290,13.834345689577985,18.816492837220757
+"simple trees (15 leaves, min 40 rows/leaf)",295,13.817358040941862,18.81526346275179
+"simple trees (15 leaves, min 40 rows/leaf)",300,13.79686167091517,18.808012772761707
+"simple trees (15 leaves, min 40 rows/leaf)",305,13.779483424546259,18.795293269674776
+"simple trees (15 leaves, min 40 rows/leaf)",310,13.766373328481857,18.795835325804156
+"simple trees (15 leaves, min 40 rows/leaf)",315,13.745669978156348,18.785657311657523
+"simple trees (15 leaves, min 40 rows/leaf)",320,13.728507850104538,18.78265715857924
+"simple trees (15 leaves, min 40 rows/leaf)",325,13.710080159662226,18.805136265900703
+"simple trees (15 leaves, min 40 rows/leaf)",330,13.696565534801598,18.811649654913982
+"simple trees (15 leaves, min 40 rows/leaf)",335,13.674205454395915,18.842757402755304
+"simple trees (15 leaves, min 40 rows/leaf)",340,13.660847173377505,18.843754611796736
+"simple trees (15 leaves, min 40 rows/leaf)",345,13.644398513475002,18.829222465198093
+"simple trees (15 leaves, min 40 rows/leaf)",350,13.630666597107183,18.829652713298717
+"simple trees (15 leaves, min 40 rows/leaf)",355,13.612005976701104,18.8227431781338
+"simple trees (15 leaves, min 40 rows/leaf)",360,13.592022723923298,18.827578435389842
+"simple trees (15 leaves, min 40 rows/leaf)",365,13.576926183642854,18.829759146122797
+"simple trees (15 leaves, min 40 rows/leaf)",370,13.558969102303882,18.847141297732094
+"simple trees (15 leaves, min 40 rows/leaf)",375,13.54665487753908,18.84921904126454
+"simple trees (15 leaves, min 40 rows/leaf)",380,13.527675251853362,18.865021292841035
+"simple trees (15 leaves, min 40 rows/leaf)",385,13.511584988284936,18.862608860737463
+"simple trees (15 leaves, min 40 rows/leaf)",390,13.489198575552642,18.85529744219476
+"simple trees (15 leaves, min 40 rows/leaf)",395,13.475991969972782,18.858805780113737
+"simple trees (15 leaves, min 40 rows/leaf)",400,13.462371876982312,18.855658847002363
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",1,29.79607232837547,34.09659664724679
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",5,23.482381358543,28.192501112863624
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",10,19.000555267833242,23.7955640467955
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",15,16.644452505247298,21.253936961138887
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",20,15.411254034422395,19.98048722258227
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",25,14.659769373347943,19.259343068702236
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",30,14.151349151269603,18.90008775969422
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",35,13.781384164092787,18.666837136838147
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",40,13.489623750928304,18.575035373584505
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",45,13.27102766047745,18.521112762277607
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",50,13.05913091380793,18.464270525320398
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",55,12.892033040246284,18.429282660746118
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",60,12.729635118602125,18.427333075029544
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",65,12.597891175268876,18.416508215770357
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",70,12.46274300568596,18.418306979796004
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",75,12.347972349522742,18.411876393427452
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",80,12.230064835170348,18.399570842204984
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",85,12.10556157701544,18.388321180342643
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",90,12.000355270006208,18.377972862473072
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",95,11.894595563471153,18.377115787418123
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",100,11.801826309682001,18.362438877956738
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",105,11.709059782910808,18.36179904581482
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",110,11.633597057565332,18.358184982653697
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",115,11.559957868560444,18.354684489053785
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",120,11.499481599548158,18.35577260724424
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",125,11.439621842758328,18.36376829212506
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",130,11.371233904942029,18.36627307985301
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",135,11.309393736507198,18.366401550141905
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",140,11.247198284145751,18.366876580206945
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",145,11.201763447239264,18.366583268941522
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",150,11.116209154513959,18.360769329019043
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",155,11.055461187028873,18.359064340543203
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",160,11.009366098221955,18.358361161923245
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",165,10.959074143565688,18.346980657096648
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",170,10.893049077868616,18.34912020862799
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",175,10.83334953697854,18.35374946950634
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",180,10.783247474863439,18.356253527072596
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",185,10.72010135451851,18.360569084939907
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",190,10.67439520759306,18.359083488779856
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",195,10.634127437020082,18.352847594804356
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",200,10.594041205889216,18.351068666133767
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",205,10.548355037041208,18.35024864839924
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",210,10.475879759484865,18.349592906415193
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",215,10.41846598168573,18.35026322144528
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",220,10.36858895059832,18.3459862959165
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",225,10.298601297905236,18.353961084240606
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",230,10.25442430140509,18.35147148682718
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",235,10.211391118466846,18.352689553569867
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",240,10.180667088096676,18.349574110352147
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",245,10.151164702123822,18.349768188826474
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",250,10.121478051604718,18.35074056312605
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",255,10.089649634956467,18.352043530280454
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",260,10.045974005247228,18.34687970726327
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",265,10.016152588574684,18.344907084454942
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",270,9.972336235481462,18.348565216561646
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",275,9.94407529495392,18.347461116542647
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",280,9.898463250694356,18.352264106233466
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",285,9.85708207495396,18.352945539443798
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",290,9.836057157734551,18.351727907447277
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",295,9.815979131730568,18.351999880512427
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",300,9.775939776735054,18.35331529111741
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",305,9.742488863869966,18.351113598500408
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",310,9.703940961821326,18.34767819437413
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",315,9.664642406893941,18.34903741401816
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",320,9.637446111891903,18.35042028686134
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",325,9.602730183533838,18.34998136060569
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",330,9.571840355972093,18.35737799680801
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",335,9.54628547115756,18.358648806458817
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",340,9.528330382929719,18.359523352093213
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",345,9.504549009489267,18.357878110324364
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",350,9.475776776301426,18.360361120598487
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",355,9.464276794878318,18.358417430559495
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",360,9.449845832339376,18.355987810296902
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",365,9.431695701977992,18.35221231949084
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",370,9.41099340163362,18.353317060130294
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",375,9.392998735586493,18.356408595633503
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",380,9.375869961711448,18.356816833846047
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",385,9.356432435421773,18.358103879088016
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",390,9.343225462386595,18.360384122252192
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",395,9.33118097329524,18.360540318586676
+"flexible trees (127 leaves, min 3 rows/leaf, no L2)",400,9.315879758807373,18.36067241325497

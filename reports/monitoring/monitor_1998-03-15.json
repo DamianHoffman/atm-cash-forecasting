@@ -1,0 +1,33 @@
+{
+  "as_of": "1998-03-15",
+  "status": "WARNING",
+  "forecast_flags": [],
+  "data_flags": [
+    "ATM_WITH_3_PLUS_MISSING_DAYS",
+    "EXTREME_VALUES"
+  ],
+  "accuracy": [
+    {
+      "model": "hgb_direct",
+      "wape": 14.783280044058628,
+      "mase": 0.6364607554432545,
+      "bias": 2.8147985999502345,
+      "n": 3062
+    },
+    {
+      "model": "mean_same_weekday_4w",
+      "wape": 15.621692333538553,
+      "mase": 0.6724821400726598,
+      "bias": -0.8156953281050109,
+      "n": 3062
+    },
+    {
+      "model": "seasonal_naive_7",
+      "wape": 19.604343888139297,
+      "mase": 0.8412124527840074,
+      "bias": -2.9442731599548457,
+      "n": 3062
+    }
+  ],
+  "reference_wape": 18.971213400756568
+}

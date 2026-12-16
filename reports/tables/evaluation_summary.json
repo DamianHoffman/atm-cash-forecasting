@@ -1,0 +1,14 @@
+{
+  "winners": {
+    "ets_holt_winters": "ets_damped_trend",
+    "ridge_direct": "ridge_alpha_1000",
+    "hgb_direct": "hgb_leaves15_iter100_abs"
+  },
+  "n_folds": 16,
+  "n_dev_folds": 12,
+  "n_holdout_folds": 4,
+  "holdout_rows_of_unselected_candidates": 0,
+  "compute_seconds_final_models": 463.2280912919996,
+  "compute_seconds_all_tuning_candidates": 1026.2417976509994,
+  "ets_fallbacks": 0
+}
