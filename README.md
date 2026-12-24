@@ -112,6 +112,6 @@ docs/      data_dictionary  decisions  findings_log  error_analysis  overfitting
 
 1990s UK data; a 56-day hold-out; weekly independent refills in the cash simulation; Holt-Winters fitted per ATM without holiday information; the monitoring thresholds are conventions to be calibrated; real demand is censored when an ATM runs out of cash (not visible in withdrawals).
 
-## Attribution, licence, AI use
+## Attribution, licence
 
-Data: Godahewa et al., Monash Time Series Forecasting Repository, NN5 Daily Dataset (with Missing Values), Zenodo, DOI 10.5281/zenodo.4656110, CC BY 4.0; original NN5 competition data. Fallback copy: R package TSPred (Salles, Ogasawara). Code: MIT licence (see `LICENSE`). AI assistance is documented in [docs/ai_usage.md](docs/ai_usage.md).
+Data: Godahewa et al., Monash Time Series Forecasting Repository, NN5 Daily Dataset (with Missing Values), Zenodo, DOI 10.5281/zenodo.4656110, CC BY 4.0; original NN5 competition data. Fallback copy: R package TSPred (Salles, Ogasawara). Code: MIT licence (see `LICENSE`).
